@@ -1,0 +1,15 @@
+# Copy this file to ~/.brain/config.toml and adjust the project mappings.
+[settings]
+retention_days = 180
+live_cache_days = 30
+max_db_mb = 200
+get_max_chars = 4000
+search_limit = 10
+
+[projects.acme-website]
+aliases = ["acme", "acme-co"]
+jira = ["ACME"]
+bitbucket = ["acme-website"]
+donedone = [12345]
+basecamp = [67890]
+notion = []

@@ -1,0 +1,11 @@
+{
+  "object": "page",
+  "id": "database-row",
+  "parent": {"type": "database_id", "database_id": "db-1"},
+  "created_time": "2026-11-01T00:00:00.000Z",
+  "last_edited_time": "2026-11-21T00:00:00.000Z",
+  "properties": {
+    "Task": {"type": "title", "title": [{"plain_text": "Database task"}]},
+    "State": {"type": "select", "select": {"name": "Open"}}
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "order_number": "12",
+  "title": "Recent ACME-12 issue",
+  "description": "<p>Markdown body for ACME-13</p>",
+  "description_markdown": "Markdown body for ACME-13",
+  "status": {"id": 12, "name": "Open"},
+  "created_on": "/Date(1794873600000)/",
+  "creator": {"id": 1, "name": "Ada"},
+  "fixer": {"id": 2, "name": "Grace"},
+  "tester": {"id": 1, "name": "Ada"},
+  "attachments": [{"id": 7, "path": "https://example.test/screenshot.png"}],
+  "histories": [
+    {
+      "id": 100,
+      "created_on": "/Date(1794960000000)/",
+      "action": "Ada made Grace the new fixer.",
+      "description": "<p>Looks good</p>",
+      "description_markdown": "Looks good",
+      "creator": {"id": 1, "name": "Ada"}
+    }
+  ]
+}

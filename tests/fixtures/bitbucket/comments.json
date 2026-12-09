@@ -1,0 +1,11 @@
+{
+  "values": [
+    {
+      "user": {"display_name": "Ada"},
+      "created_on": "2026-11-03T00:00:00+00:00",
+      "content": {"raw": "Review note"},
+      "inline": {"path": "src/app.py"}
+    },
+    {"deleted": true, "content": {"raw": "gone"}}
+  ]
+}

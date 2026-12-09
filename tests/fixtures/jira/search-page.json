@@ -1,0 +1,19 @@
+{
+  "issues": [
+    {
+      "key": "ACME-42",
+      "fields": {
+        "summary": "Fix ACME-7",
+        "description": {"type": "doc", "content": [{"type": "paragraph", "content": [{"type": "text", "text": "Description ACME-8"}]}]},
+        "status": {"name": "Open"},
+        "issuetype": {"name": "Bug"},
+        "assignee": {"displayName": "Ada"},
+        "reporter": {"displayName": "Bob"},
+        "created": "2026-11-01T00:00:00+00:00",
+        "updated": "2026-11-02T00:00:00+00:00",
+        "parent": {"key": "ACME-1"}
+      }
+    }
+  ],
+  "nextPageToken": "next"
+}

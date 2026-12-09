@@ -1,0 +1,26 @@
+[project]
+name = "brain"
+version = "0.1.0"
+description = "Local work-item search for coding agents"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx",
+    "mcp>=2.3.0,<3",
+    "python-dotenv",
+]
+
+[project.scripts]
+brain = "brain.cli:main"
+brain-mcp = "brain.mcp_server:main"
+
+[dependency-groups]
+dev = [
+  "pytest",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

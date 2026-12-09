@@ -1,0 +1,1 @@
+"""Service source adapters."""

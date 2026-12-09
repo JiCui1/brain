@@ -1,0 +1,11 @@
+[
+  {
+    "id": 101,
+    "type": "comment",
+    "content": "<p>Reply ACME-13</p>",
+    "created_at": "2026-11-17T11:00:00Z",
+    "updated_at": "2026-11-17T11:00:00Z",
+    "creator": {"name": "Bob"},
+    "parent": {"id": 100, "type": "message", "title": "A message"}
+  }
+]
